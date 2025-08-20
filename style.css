@@ -1,0 +1,124 @@
+:root {
+    --primary: #667eea;
+    --secondary: #764ba2;
+    --bg: #f7f7f7;
+    --text: #333;
+    --done: #d1ffd1;
+    --danger: #ff6b6b;
+  }
+  
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  body {
+    background: linear-gradient(to right, var(--primary), var(--secondary));
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background 0.5s;
+  }
+  
+  .todo-container {
+    background: white;
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 400px;
+    transition: all 0.3s ease-in-out;
+  }
+  
+  .todo-container h1 {
+    text-align: center;
+    margin-bottom: 1rem;
+    color: var(--text);
+  }
+  
+  .input-section {
+    display: flex;
+    gap: 10px;
+  }
+  
+  input[type='text'] {
+    flex: 1;
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+  }
+  
+  button {
+    padding: 10px 15px;
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+  
+  button:hover {
+    background-color: #5561d1;
+  }
+  
+  ul {
+    list-style: none;
+    margin-top: 1rem;
+    max-height: 300px;
+    overflow-y: auto;
+  }
+  
+  li {
+    background: #f1f1f1;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.2s ease-in-out;
+  }
+  
+  li.done {
+    background: var(--done);
+    text-decoration: line-through;
+    color: #666;
+  }
+  
+  .delete-btn {
+    background: var(--danger);
+    border: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    font-size: 0.9rem;
+  }
+  
+  .dark-mode {
+    background: #222;
+    color: #eee;
+  }
+  
+  .dark-mode .todo-container {
+    background: #333;
+    color: white;
+  }
+  
+  .dark-mode input[type='text'] {
+    background: #444;
+    color: white;
+    border: 1px solid #666;
+  }
+  
+  .dark-mode-btn {
+    margin-top: 1rem;
+    width: 100%;
+    background: #444;
+  }
+  
